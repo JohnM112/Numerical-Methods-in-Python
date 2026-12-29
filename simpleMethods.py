@@ -38,7 +38,8 @@ def bisect(func: Callable[[float], float], a: float, b: float, tolerance: float)
     At Iteration: 36
     Ran for: 0.0000000000 s
     Solution: 1.2747076427476713
-    Out[263]: 1.2747076427476713
+    -----------------------------
+    1.2747076427476713
     '''
     
     if func(a)*func(b)>0:
